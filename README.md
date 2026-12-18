@@ -70,5 +70,5 @@ I'm a software developer based in Saudi Arabia focused on designing clean, modul
 ### 📫 Connect with Me | للتواصل
 
 - 📧 **Email / البريد الإلكتروني:** [dev.hassanalfaqih@gmail.com](mailto:dev.hassanalfaqih@gmail.com)
-- 💼 **LinkedIn:** [LinkedIn URL here](https://www.linkedin.com/)
+- 💼 **LinkedIn:** [Hassan Alfaqih](https://www.linkedin.com/in/hassan-alfaqih-423338457)
 - 📍 **Location / الموقع:** Kingdom of Saudi Arabia (المملكة العربية السعودية)
